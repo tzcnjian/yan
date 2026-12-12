@@ -114,6 +114,15 @@ body{
 .wall button:hover{background:rgba(255,215,106,.16);transform:translateY(-2px)}
 .wall .note{color:var(--sub);font-size:12px;letter-spacing:.05em;opacity:.7}
 
+.credit{
+  position:fixed;left:50%;bottom:8px;transform:translateX(-50%);
+  z-index:20;font-size:11px;letter-spacing:.06em;color:var(--sub);
+  opacity:.7;display:flex;gap:8px;align-items:center;
+}
+.credit a{color:var(--sub);text-decoration:none;transition:color .2s}
+.credit a:hover{color:#ffd76a}
+.credit .sep{opacity:.5}
+
 #wishPanel{
   position:fixed;inset:0;z-index:30;display:none;
   align-items:center;justify-content:center;background:rgba(0,0,0,.55);
@@ -179,6 +188,13 @@ body{
       <button class="send" id="wishSend">点燃 🎆</button>
     </div>
   </div>
+</div>
+
+<!-- 收官鸣谢 -->
+<div class="credit">
+  <span>西子工作室 · 烟火</span>
+  <span class="sep">·</span>
+  <a href="https://all.xizi.me/">项目总站</a>
 </div>
 
 <script>
